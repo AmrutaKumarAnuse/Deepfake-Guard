@@ -1,0 +1,1 @@
+Deepfake-Guard project: Deepfake detection template using CNN.
